@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "teamping",
+  "version": "${version}",
+  "name": "Team Ping",
+  "description": "A tiny through-wall position marker shared with players on your channel.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.teamping.client.TeamPingClient"],
+    "modmenu": ["com.teamping.client.ModMenuIntegration"]
+  },
+  "mixins": [{ "config": "teamping.mixins.json", "environment": "client" }],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": { "modmenu": "*" }
+}

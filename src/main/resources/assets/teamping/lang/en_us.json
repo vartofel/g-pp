@@ -1,0 +1,15 @@
+{
+  "key.category.teamping.main": "Team Ping",
+  "key.teamping.toggle": "Toggle marker",
+  "teamping.on": "Marker ON (channel %s)",
+  "teamping.off": "Marker OFF",
+  "teamping.no_relay": "Set a relay address in the Team Ping settings",
+  "teamping.connecting": "Marker ON (channel %s), still connecting to the relay",
+  "teamping.config.relay": "Relay address (wss://...)",
+  "teamping.config.team_key": "Team key (optional)",
+  "teamping.config.title": "Team Ping Settings",
+  "teamping.config.channel": "Channel (1-1000)",
+  "teamping.config.color": "Marker color (HEX)",
+  "teamping.config.key": "Toggle key: %s",
+  "teamping.config.listening": "> press a key or mouse button (Esc cancels) <"
+}
