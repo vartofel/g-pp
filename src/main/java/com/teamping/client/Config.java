@@ -17,7 +17,7 @@ public final class Config {
     public int channel = 1;
     public String color = "#35E0FF";
     /** WebSocket address of your relay, e.g. wss://my-relay.example.com */
-    public String relayUrl = "";
+   public String relayUrl = "wss://g-pp.onrender.com";
     /** Optional shared password; only players with the same one see each other. */
     public String teamKey = "";
 
